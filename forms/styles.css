@@ -1,0 +1,31 @@
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+section, button {
+    margin: 10px 4px;
+}
+
+section > label {
+    width: 250px;
+    display: inline-block;
+}
+
+section input, section select, section textarea, button {
+    width: 200px;
+    border: 1px solid gray;
+    padding: 6px;
+    border-radius: 4px;
+}
+
+textarea {
+    height: 4lh;
+}
+
+div.radio-group {
+    display: inline-block;
+    width: 200px;
+}

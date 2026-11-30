@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Job Application Portal</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Job Application Portal</h1>
+        <form>
+            <fieldset>
+                <legend>Primary Information</legend>
+
+                <section>
+                    <label for="fname">Full name</label>
+                    <input type="text" name="fullname" id="fname">
+                </section>
+
+                <section>
+                    <label for="gyear">Graduating year</label>
+                    <input type="number" name="gradyear" id="gyear">
+                </section>
+
+                <section>
+                    <label for="bday">Date of birth</label>
+                    <input type="date" name="dob" id="bday">
+                </section>
+            </fieldset>
+
+            <fieldset>
+                <legend>Other data</legend>
+
+                <section>
+                    <label for="how">How did you hear about us?</label>
+                    <select name="hearabout" id="how">
+                        <option value="friends">Friends/Family</option>
+                        <option value="socials">Linkedin</option>
+                        <option value="ads">Advertisement</option>
+                        <option value="online">Online</option>
+                    </select>
+                </section>
+
+                <section>
+                    <label for="resume">Resume</label>
+                    <textarea name="resume" id="resume"></textarea>
+                </section>
+                
+                <section>
+                    <label for="">Currently employed</label>
+
+                    <div class="radio-group">
+                        <div class="radio">
+                            <input type="radio" name="employed" id="yes">
+                            <label>Yes</label>
+                        </div>
+                        <div class="radio">
+                            <input type="radio" name="employed" id="no">
+                            <label>No</label>
+                        </div>
+                        <div class="radio">
+                            <input type="radio" name="employed" id="maybe">
+                            <label>Maybe</label>
+                        </div>
+                    </div>
+                </section>
+            </fieldset>
+
+            <button type="submit">Submit Application!</button>
+        </form>
+    </body>
+</html>
